@@ -1,0 +1,65 @@
+{
+  "01_myrmica_worker_PL_1x.wav": {
+    "file": "01_myrmica_worker_PL_1x.wav",
+    "dur_sec": 1.359,
+    "realized_fpeak_hz": 1218.1,
+    "realized_centroid_hz": 1227.9,
+    "realized_bw_hz": 214.5
+  },
+  "02_myrmica_queen_PL_1x.wav": {
+    "file": "02_myrmica_queen_PL_1x.wav",
+    "dur_sec": 1.31,
+    "realized_fpeak_hz": 833.6,
+    "realized_centroid_hz": 868.1,
+    "realized_bw_hz": 170.9
+  },
+  "03_phengaris_parasite_PL_1x.wav": {
+    "file": "03_phengaris_parasite_PL_1x.wav",
+    "dur_sec": 1.316,
+    "realized_fpeak_hz": 729.2,
+    "realized_centroid_hz": 766.7,
+    "realized_bw_hz": 170.7
+  },
+  "04_myrmica_queen_NL_1x.wav": {
+    "file": "04_myrmica_queen_NL_1x.wav",
+    "dur_sec": 1.232,
+    "realized_fpeak_hz": 993.9,
+    "realized_centroid_hz": 1013.1,
+    "realized_bw_hz": 192.6
+  },
+  "05_phengaris_parasite_NL_1x.wav": {
+    "file": "05_phengaris_parasite_NL_1x.wav",
+    "dur_sec": 1.23,
+    "realized_fpeak_hz": 682.7,
+    "realized_centroid_hz": 757.1,
+    "realized_bw_hz": 241.5
+  },
+  "06_myrmica_queen_PL_4x_slowmo.wav": {
+    "file": "06_myrmica_queen_PL_4x_slowmo.wav",
+    "dur_sec": 2.62,
+    "realized_fpeak_hz": 426.0,
+    "realized_centroid_hz": 436.6,
+    "realized_bw_hz": 90.1
+  },
+  "07_phengaris_parasite_PL_4x_slowmo.wav": {
+    "file": "07_phengaris_parasite_PL_4x_slowmo.wav",
+    "dur_sec": 2.633,
+    "realized_fpeak_hz": 378.3,
+    "realized_centroid_hz": 381.8,
+    "realized_bw_hz": 90.5
+  },
+  "00_ANT_UPCAST_TOUR_W_vs_Q_vs_Phengaris.wav": {
+    "file": "00_ANT_UPCAST_TOUR_W_vs_Q_vs_Phengaris.wav",
+    "dur_sec": 15.928,
+    "realized_fpeak_hz": 378.3,
+    "realized_centroid_hz": 715.4,
+    "realized_bw_hz": 304.5
+  },
+  "08_lasius_pheromone_diphthong_correct_vs_error_vs_scalar.wav": {
+    "file": "08_lasius_pheromone_diphthong_correct_vs_error_vs_scalar.wav",
+    "dur_sec": 9.68,
+    "realized_fpeak_hz": 660.4,
+    "realized_centroid_hz": 591.2,
+    "realized_bw_hz": 102.0
+  }
+}

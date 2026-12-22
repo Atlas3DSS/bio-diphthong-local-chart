@@ -1,0 +1,289 @@
+{
+  "study": "S=0 Dominica Sperm Whale Re-Audit under Diphthong & Local-Chart Framework",
+  "source": "Sharma, Gero, Payne, Gruber, Rus, Torralba & Andreas (Nature Communications 2024; pratyushasharma/sw-combinatoriality)",
+  "dialogues": {
+    "cols_detected": {
+      "whale": "Whale",
+      "ts": "TsTo"
+    },
+    "WHALE_T1_handoff": {
+      "n_dialogues_recs": 219,
+      "n_valid_codas": 3826,
+      "n_pairs_in_window": 3496,
+      "n_turn_handoffs": 2182,
+      "n_same_whale": 1314,
+      "overlap_rate_in_handoffs": 0.4148,
+      "speakerA_duration_on_handoff": {
+        "n_g1": 2182,
+        "n_g0": 1314,
+        "mean_g1": 0.93514,
+        "mean_g0": 0.896,
+        "pooled_diff": 0.03914,
+        "cohens_d": 0.1045,
+        "n_paired_clusters": 214,
+        "cluster_diff": -0.00119,
+        "ci95": [
+          -0.01692,
+          0.01522
+        ],
+        "p_perm": 0.890621875624875
+      },
+      "speakerA_early_ici_on_handoff": {
+        "n_g1": 2182,
+        "n_g0": 1314,
+        "mean_g1": 0.29154,
+        "mean_g0": 0.27361,
+        "pooled_diff": 0.01793,
+        "cohens_d": 0.1238,
+        "n_paired_clusters": 214,
+        "cluster_diff": 0.00639,
+        "ci95": [
+          -0.00173,
+          0.01468
+        ],
+        "p_perm": 0.1267746450709858
+      },
+      "speakerA_late_ici_on_handoff": {
+        "n_g1": 2182,
+        "n_g0": 1314,
+        "mean_g1": 0.16309,
+        "mean_g0": 0.1571,
+        "pooled_diff": 0.00599,
+        "cohens_d": 0.0876,
+        "n_paired_clusters": 214,
+        "cluster_diff": 0.00081,
+        "ci95": [
+          -0.00281,
+          0.0045
+        ],
+        "p_perm": 0.6720655868826235
+      },
+      "speakerA_polarity_on_handoff": {
+        "n_g1": 2182,
+        "n_g0": 1314,
+        "mean_g1": -0.23687,
+        "mean_g0": -0.20545,
+        "pooled_diff": -0.03142,
+        "cohens_d": -0.1736,
+        "n_paired_clusters": 214,
+        "cluster_diff": -0.01944,
+        "ci95": [
+          -0.03479,
+          -0.00534
+        ],
+        "p_perm": 0.008798240351929614
+      },
+      "speakerA_end_stretch_on_handoff": {
+        "n_g1": 2182,
+        "n_g0": 1314,
+        "mean_g1": -0.2384,
+        "mean_g0": -0.19237,
+        "pooled_diff": -0.04603,
+        "cohens_d": -0.1871,
+        "n_paired_clusters": 214,
+        "cluster_diff": -0.03651,
+        "ci95": [
+          -0.05985,
+          -0.01525
+        ],
+        "p_perm": 0.0015996800639872025
+      },
+      "speakerA_nclicks_on_handoff": {
+        "n_g1": 2182,
+        "n_g0": 1314,
+        "mean_g1": 5.56141,
+        "mean_g0": 5.77702,
+        "pooled_diff": -0.21561,
+        "cohens_d": -0.0779,
+        "n_paired_clusters": 214,
+        "cluster_diff": -0.28957,
+        "ci95": [
+          -0.58362,
+          -0.02732
+        ],
+        "p_perm": 0.03679264147170566
+      },
+      "speakerA_plus1_ornament_rate_on_handoff": {
+        "n_g1": 2182,
+        "n_g0": 1314,
+        "mean_g1": 0.03666,
+        "mean_g0": 0.0411,
+        "pooled_diff": -0.00443,
+        "cohens_d": -0.0231,
+        "n_paired_clusters": 214,
+        "cluster_diff": -0.00565,
+        "ci95": [
+          -0.02835,
+          0.01666
+        ],
+        "p_perm": 0.6172765446910617
+      },
+      "early_late_cancellation_fraction": 0.0
+    },
+    "WHALE_T2_dyadic_coupling": {
+      "all_turn_handoffs": {
+        "duration_rubato_coupling": {
+          "n_pairs": 2182,
+          "obs_r": 0.6984,
+          "within_rec_null_mean_r": 0.6146,
+          "excess_coupling_r": 0.0838,
+          "p_perm": 0.0003332222592469177
+        },
+        "polarity_diphthong_coupling": {
+          "n_pairs": 2182,
+          "obs_r": 0.3705,
+          "within_rec_null_mean_r": 0.3239,
+          "excess_coupling_r": 0.0466,
+          "p_perm": 0.009996667777407531
+        },
+        "end_stretch_coupling": {
+          "n_pairs": 2182,
+          "obs_r": 0.2532,
+          "within_rec_null_mean_r": 0.2491,
+          "excess_coupling_r": 0.0041,
+          "p_perm": 0.8450516494501833
+        },
+        "nclicks_coupling": {
+          "n_pairs": 2182,
+          "obs_r": 0.0383,
+          "within_rec_null_mean_r": 0.1819,
+          "excess_coupling_r": -0.1436,
+          "p_perm": 0.0006664445184938354
+        }
+      },
+      "same_click_count_turn_handoffs": {
+        "n_pairs": 1397,
+        "duration_rubato_coupling": {
+          "n_pairs": 1397,
+          "obs_r": 0.8296,
+          "within_rec_null_mean_r": 0.7402,
+          "excess_coupling_r": 0.0894,
+          "p_perm": 0.0003332222592469177
+        },
+        "polarity_diphthong_coupling": {
+          "n_pairs": 1397,
+          "obs_r": 0.6643,
+          "within_rec_null_mean_r": 0.535,
+          "excess_coupling_r": 0.1293,
+          "p_perm": 0.0003332222592469177
+        },
+        "end_stretch_coupling": {
+          "n_pairs": 1397,
+          "obs_r": 0.5197,
+          "within_rec_null_mean_r": 0.4369,
+          "excess_coupling_r": 0.0829,
+          "p_perm": 0.0023325558147284237
+        }
+      },
+      "same_whale_continuations": {
+        "duration_rubato_coupling": {
+          "n_pairs": 1314,
+          "obs_r": 0.9315,
+          "within_rec_null_mean_r": 0.7912,
+          "excess_coupling_r": 0.1403,
+          "p_perm": 0.0003332222592469177
+        },
+        "polarity_diphthong_coupling": {
+          "n_pairs": 1314,
+          "obs_r": 0.8169,
+          "within_rec_null_mean_r": 0.4969,
+          "excess_coupling_r": 0.32,
+          "p_perm": 0.0003332222592469177
+        }
+      }
+    },
+    "WHALE_T4_dialogue_wav": {
+      "file": "docs/audio/09_dominica_real_sperm_whale_dialogue.wav",
+      "rec": "sw085a003_20590",
+      "whales": [
+        "1",
+        "2"
+      ],
+      "n_codas": 12,
+      "n_alternations": 11,
+      "dur_sec": 13.79
+    }
+  },
+  "dominica_codas_local_chart": {
+    "n_total_codas": 8719,
+    "top_coda_types": {
+      "1+1+3": 3589,
+      "5R1": 1510,
+      "5R3": 642,
+      "4R2": 340,
+      "5R2": 287,
+      "5-NOISE": 280,
+      "4D": 219,
+      "6i": 188
+    },
+    "strict_date_grouped_unit_chart_cv": {
+      "1+1+3": {
+        "n_codas": 3418,
+        "modal_n_intervals": 4,
+        "n_units": 9,
+        "units": [
+          "A",
+          "D",
+          "F",
+          "J",
+          "N",
+          "S",
+          "T",
+          "U",
+          "V"
+        ],
+        "n_days": 71,
+        "chance_bal_acc": 0.1111,
+        "majority_acc": 0.2493,
+        "scalar_duration_only": {
+          "acc": 0.0965,
+          "bal_acc": 0.0482
+        },
+        "dipfold_ici_shape_only": {
+          "acc": 0.1039,
+          "bal_acc": 0.054
+        },
+        "both_duration_plus_shape": {
+          "acc": 0.0711,
+          "bal_acc": 0.0348
+        },
+        "day_shuffled_null_bal_acc_mean": 0.0654,
+        "p_perm_day_level": 0.8638
+      },
+      "5R1": {
+        "n_codas": 1510,
+        "modal_n_intervals": 4,
+        "n_units": 10,
+        "units": [
+          "A",
+          "D",
+          "F",
+          "J",
+          "N",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V"
+        ],
+        "n_days": 72,
+        "chance_bal_acc": 0.1,
+        "majority_acc": 0.149,
+        "scalar_duration_only": {
+          "acc": 0.0669,
+          "bal_acc": 0.0493
+        },
+        "dipfold_ici_shape_only": {
+          "acc": 0.0656,
+          "bal_acc": 0.0496
+        },
+        "both_duration_plus_shape": {
+          "acc": 0.057,
+          "bal_acc": 0.046
+        },
+        "day_shuffled_null_bal_acc_mean": 0.0539,
+        "p_perm_day_level": 0.6312
+      }
+    }
+  }
+}

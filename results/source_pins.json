@@ -1,0 +1,78 @@
+{
+  "schema_version": "bio_diphthong_source_pins/v1",
+  "certifies_zero_unknowns": false,
+  "sources": [
+    {
+      "filename": "z4954599_czaczkes_errors_pheromone.xlsx",
+      "bytes": 4498427,
+      "sha256": "4740046c442f7e240961844c255dd9627e703685a985bfbba0d0da19f4c52c07",
+      "url": "https://zenodo.org/records/4954599",
+      "doi": "10.5061/dryad.mr73c",
+      "citation": "Czaczkes & Heinze (2015, Proc. R. Soc. B)"
+    },
+    {
+      "filename": "z4973604_Experiment1.xlsx",
+      "bytes": 1214559,
+      "sha256": "80f4b7e6cdfb9cef9d47a596597f3a9a69006460c15b5ca4c2cd3c9d0f317e79",
+      "url": "https://zenodo.org/records/4973604",
+      "doi": "10.5061/dryad.gb8h60p",
+      "citation": "Czaczkes, Beckwith, Horsch & Hartig (2019, Proc. R. Soc. B)"
+    },
+    {
+      "filename": "z4973604_Experiment2.xlsx",
+      "bytes": 171603,
+      "sha256": "98b3aadf5c3a5c80671a59736bb69392b9cf22fb7ee1c0296a78580d6a96e338",
+      "url": "https://zenodo.org/records/4973604",
+      "doi": "10.5061/dryad.gb8h60p",
+      "citation": "Czaczkes, Beckwith, Horsch & Hartig (2019, Proc. R. Soc. B)"
+    },
+    {
+      "filename": "z4945237_czaczkes_neg_feedback.xlsx",
+      "bytes": 322121,
+      "sha256": "8d6d1d6e8da93daee108dddf64b9b9d70eaaaf1b1e340979a931b2cac3d96c1b",
+      "url": "https://zenodo.org/records/4945237",
+      "doi": "10.5061/dryad.qz612jm8x",
+      "citation": "Wendt, Kleinhoelting & Czaczkes (2020, J. R. Soc. Interface)"
+    },
+    {
+      "filename": "z4991713_latty_networks.xlsx",
+      "bytes": 61521,
+      "sha256": "222b39fd8b014c0344d1a71b294a0d699ff0a4fa51f5b10836670bc5b3b296cf",
+      "url": "https://zenodo.org/records/4991713",
+      "doi": "10.5061/dryad.t21kq",
+      "citation": "Latty, Holmes, Makinson & Beekman (2017, J. Exp. Biol.)"
+    },
+    {
+      "filename": "z4931703_straight_path_geometry.xlsx",
+      "bytes": 14760,
+      "sha256": "111899944ec36486a249e8945dbf84a3fa776cfc1133433cab306b6a3d049c5f",
+      "url": "https://zenodo.org/records/4931703",
+      "doi": "10.5061/dryad.1f24f",
+      "citation": "Bles, Boehly, Deneubourg & Nicolis (2018, Biol. Lett.)"
+    },
+    {
+      "filename": "Phengaris_Myrmica_coevolution_v1.1.zip",
+      "bytes": 262828,
+      "sha256": "4457d72a47ba2fdd0c2604d3cf395bcb8a3016c99be83cea3d62936e50600163",
+      "url": "https://zenodo.org/records/17791600",
+      "doi": "10.5281/zenodo.17791600",
+      "citation": "S\u00e1nchez-Garc\u00eda, Wynhoff, D'Ettorre, Leroy, Kajzer-Bonk, Ma\u00e1k, Barbero, Casacci & Witek (2025)"
+    },
+    {
+      "filename": "DominicaCodas.csv",
+      "bytes": 747518,
+      "sha256": "53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45",
+      "url": "https://raw.githubusercontent.com/pratyushasharma/sw-combinatoriality/main/data/DominicaCodas.csv",
+      "doi": "10.1038/s41467-024-47221-8",
+      "citation": "Sharma, Gero, Payne, Gruber, Rus, Torralba & Andreas (2024, Nat. Commun.)"
+    },
+    {
+      "filename": "sperm-whale-dialogues.csv",
+      "bytes": 500380,
+      "sha256": "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
+      "url": "https://raw.githubusercontent.com/pratyushasharma/sw-combinatoriality/main/data/sperm-whale-dialogues.csv",
+      "doi": "10.1038/s41467-024-47221-8",
+      "citation": "Sharma, Gero, Payne, Gruber, Rus, Torralba & Andreas (2024, Nat. Commun.)"
+    }
+  ]
+}

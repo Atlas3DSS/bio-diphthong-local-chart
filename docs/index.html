@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biological Diphthongs & Local Foveal Charts — Interactive Audio Microscope</title>
+<style>
+  :root {
+    --bg: #f8f6f0; --card: #ffffff; --ink: #1a1e26; --muted: #5b6370;
+    --border: #d8d4ca; --blue: #2166ac; --red: #c43a30; --teal: #188e80; --purp: #7a44a6;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background: var(--bg); color: var(--ink); line-height: 1.5; }
+  header { background: #1e2430; color: #f8f6f0; padding: 28px 24px; }
+  header h1 { margin: 0 0 6px; font-size: 1.7rem; }
+  header p { margin: 0; color: #cbd2dd; max-width: 980px; font-size: 0.96rem; }
+  main { max-width: 1220px; margin: 24px auto; padding: 0 20px 60px; }
+  .banner-img { width: 100%; border-radius: 10px; border: 1px solid var(--border); background: #fff; box-shadow: 0 4px 14px rgba(0,0,0,0.06); }
+  h2 { margin: 32px 0 12px; font-size: 1.3rem; border-bottom: 2px solid var(--border); padding-bottom: 6px; }
+  .note { background: #eef4f3; border-left: 4px solid var(--teal); padding: 12px 16px; border-radius: 6px; font-size: 0.92rem; margin: 14px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+  .card h3 { margin: 0 0 4px; font-size: 1.02rem; }
+  .tag { display: inline-block; font-size: 0.74rem; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-bottom: 8px; color: #fff; }
+  .t-ant { background: var(--teal); }
+  .t-par { background: var(--red); }
+  .t-wh  { background: var(--blue); }
+  .t-ph  { background: var(--purp); }
+  .meta { font-size: 0.84rem; color: var(--muted); margin: 0 0 10px; }
+  audio { width: 100%; height: 38px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; font-size: 0.88rem; }
+  th, td { padding: 9px 12px; border-bottom: 1px solid #ebe8df; text-align: left; vertical-align: top; }
+  th { background: #efede5; font-weight: 700; }
+  .pass { color: #0f6e5a; font-weight: 700; }
+  .null { color: #6c727d; font-weight: 700; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.84rem; }
+  a { color: var(--blue); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Biological Diphthongs, Local Foveal Charts &amp; Audio Microscope</h1>
+  <p>S=0 empirical audit across 7 open Zenodo/GitHub datasets (&gt;29,500 real behavioral, vibroacoustic, chemical, and cetacean records) + astronomy-style audible upcasts of <em>Myrmica</em> ants, queen-mimicking <em>Phengaris</em> butterflies, <em>Lasius</em> pheromone diphthongs, and Dominica sperm whale dialogues.</p>
+</header>
+<main>
+  <section>
+    <h2>1. Six-Panel Empirical Proof (ANT-T1 through ANT-T6)</h2>
+    <img class="banner-img" src="ant_diphthong_and_phengaris_proof.png" alt="Six-panel empirical audit of ant pheromone diphthongs and Phengaris-Myrmica local foveal interference">
+  </section>
+
+  <section>
+    <h2>2. Astronomy-Style Acoustic Microscope (Play Inline)</h2>
+    <div class="note">
+      <strong>Physical Transparency Note (S=0):</strong> <em>Myrmica</em> ant stridulation (600&ndash;1,900 Hz) is already inside human pitch range, but occurs as micro-Newton substrate vibrations lasting ~22 ms. Clips 00&ndash;07 are FFT-verified parametric spectral reconstructions synthesized directly from measured accelerometer feature tables (<code>vibroacoustics.csv</code>: <code>fpeak</code>, <code>stdev</code>, <code>thirdq</code>, <code>delta</code>, <code>rms</code>, and <code>a/b</code> vs <code>c</code> timings), analogous to false-color X-ray astronomy sonification. Clip 09 reconstructs exact sub-millisecond Dominica whale click timestamps and inter-click intervals.
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <span class="tag t-par">FULL GUIDED TOUR (15.9 s)</span>
+        <h3>00. Side-by-Side Upcast Listening Tour</h3>
+        <p class="meta">Worker PL &rarr; Queen PL &rarr; <em>Phengaris</em> PL &rarr; Queen NL &rarr; <em>Phengaris</em> NL &rarr; 4&times; Slow-Mo Queen vs Parasite. Hear the parasite drop into the Queen's warm band and shift dialects between PL and NL.</p>
+        <audio controls preload="metadata" src="audio/00_ANT_UPCAST_TOUR_W_vs_Q_vs_Phengaris.wav"></audio>
+      </div>
+
+      <div class="card">
+        <span class="tag t-ant">MYRMICA WORKER (PL, 1&times;)</span>
+        <h3>01. Host Worker Stridulation (a &rarr; b)</h3>
+        <p class="meta">Measured peak 1,168 Hz (realized 1,218 Hz), wide scratchy spectral bandwidth (631 Hz). Alternating 2-unit gaster stroke.</p>
+        <audio controls preload="metadata" src="audio/01_myrmica_worker_PL_1x.wav"></audio>
+      </div>
+
+      <div class="card">
+        <span class="tag t-ant">MYRMICA QUEEN (PL, 1&times;)</span>
+        <h3>02. Host Queen Stridulation (a &rarr; b)</h3>
+        <p class="meta">Measured peak 816 Hz (realized 834 Hz), narrow focused woody band (373 Hz). Lower ridge strike rate on queen pars stridens.</p>
+        <audio controls preload="metadata" src="audio/02_myrmica_queen_PL_1x.wav"></audio>
+      </div>
+
+      <div class="card">
+        <span class="tag t-par">PHENGARIS PARASITE (PL, 1&times;)</span>
+        <h3>03. Queen-Spoofing Butterfly Larva (unit c)</h3>
+        <p class="meta">Zero shared ant anatomy, yet locks onto the Queen's narrow band (387 Hz BW, realized peak 729 Hz) &mdash; triggers 7.5&times; more PL royal guarding than NL parasite.</p>
+        <audio controls preload="metadata" src="audio/03_phengaris_parasite_PL_1x.wav"></audio>
+      </div>
+
+      <div class="card">
+        <span class="tag t-ant">MYRMICA QUEEN (NL, 1&times;)</span>
+        <h3>04. Reintroduced-Site Queen (NL, 1&times;)</h3>
+        <p class="meta">Local Dutch host queen shifts higher in spectral peak (realized 994 Hz) and upper quartile (1,515 Hz) vs Polish queens.</p>
+        <audio controls preload="metadata" src="audio/04_myrmica_queen_NL_1x.wav"></audio>
+      </div>
+
+      <div class="card">
+        <span class="tag t-par">PHENGARIS PARASITE (NL, 1&times;)</span>
+        <h3>05. Local NL Parasite Dialect (unit c)</h3>
+        <p class="meta">Tracks the NL queen's wider/louder local chart (realized BW 242 Hz vs PL 171 Hz). Beats real NL queens on total response (19.8 vs 15.2), yet fails to white noise on PL ants!</p>
+        <audio controls preload="metadata" src="audio/05_phengaris_parasite_NL_1x.wav"></audio>
+      </div>
+
+      <div class="card">
+        <span class="tag t-ant">4&times; SLOW-MO MICROSCOPY</span>
+        <h3>06. Queen (a &rarr; b) vs 07. Parasite (c)</h3>
+        <p class="meta">Time-magnified 4&times; so human ears resolve individual cuticular ridge clicks and the alternating a/b queen cadence vs single-unit c mimicry.</p>
+        <audio controls preload="metadata" src="audio/06_myrmica_queen_PL_4x_slowmo.wav"></audio>
+        <div style="height:8px"></div>
+        <audio controls preload="metadata" src="audio/07_phengaris_parasite_PL_4x_slowmo.wav"></audio>
+      </div>
+
+      <div class="card">
+        <span class="tag t-ph">LASIUS PHEROMONE DIPHTHONG (ANT-T1)</span>
+        <h3>08. Correct vs Error vs Flat Scalar Sum</h3>
+        <p class="meta">Three parts: (1) Correct visit (0.327 &rarr; 0.470), (2) Error visit (hesitant outbound 0.197 &rarr; urgent inbound 0.591), (3) Dorigo scalar sum (flat monotone &mdash; 96.7% cancelled!).</p>
+        <audio controls preload="metadata" src="audio/08_lasius_pheromone_diphthong_correct_vs_error_vs_scalar.wav"></audio>
+      </div>
+
+      <div class="card">
+        <span class="tag t-wh">SPERM WHALE DIALOGUE (WHALE-T1/T2)</span>
+        <h3>09. Real Dominica 2-Whale 11-Turn Exchange</h3>
+        <p class="meta">Recording <code>sw085a003_20590</code> (12 codas, 11 speaker handoffs, exact sub-millisecond timestamps &amp; ICIs). Whale 1 (warm lower click) &harr; Whale 2 (brighter click).</p>
+        <audio controls preload="metadata" src="audio/09_dominica_real_sperm_whale_dialogue.wav"></audio>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Unified Summary Table (Ants, <em>Phengaris</em> &amp; Dominica Sperm Whales)</h2>
+    <table>
+      <thead>
+        <tr><th>Test</th><th>Primary Open Dataset</th><th>Scalar / Universal Prediction</th><th>Measured S=0 Empirical Result</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>ANT-T1</strong></td><td>Czaczkes &amp; Heinze (2015), <em>L. niger</em> (n=6,540)</td><td>Scalar sum Out+In: 0.789 vs 0.797 (p=0.126 NULL, AUROC 0.476, 96.7% cancelled)</td><td>Out -0.130 (p=.0002), In +0.121 (p=.0002), Polarity +0.251 (CV AUROC 0.570); lag-1 outbound suppression (p=.0005)</td><td class="pass">PASS</td></tr>
+        <tr><td><strong>ANT-T2</strong></td><td>Czaczkes et al. (2019), <em>L. niger</em> (n=2,838)</td><td>Uniform density along route</td><td>Inbound bursts lock onto STEM (arm-stem -0.736 vs -0.201, interaction p=.0002); food value = scalar gain (p=.965)</td><td class="pass">PASS</td></tr>
+        <tr><td><strong>ANT-T3</strong></td><td>Wendt et al. (2020), <em>L. niger</em> (n=1,262)</td><td>Uniform crowding suppression</td><td>Live occupied cuts inbound (-0.459, p=.0018), out NULL (p=.259); Beads ctrl = exact NULL (p=.691/.982); DiD p=.086</td><td class="pass">PASS</td></tr>
+        <tr><td><strong>ANT-T4</strong></td><td>Latty et al. (2017), <em>L. humile</em> (n=141)</td><td>Single direct shortest trunk</td><td>Direct trunk NS (p=.552); High quality grows Branched (9.1&times;, p=.003) &amp; Connecting links (p=.0036)</td><td class="pass">PASS</td></tr>
+        <tr><td><strong>ANT-T5</strong></td><td>Bles, Boehly, Deneubourg &amp; Nicolis (2018)</td><td>Equal length = equal routing</td><td>1st arrival NULL (442s vs 438s, p=.978); 1st return 2.45&times; slower on angled (p=.0002) &rarr; 13/18 straight wins</td><td class="pass">PASS</td></tr>
+        <tr><td><strong>ANT-T6</strong></td><td>S&aacute;nchez-Garc&iacute;a, Barbero, Casacci et al. (2025)</td><td>Universal mimicry</td><td>6/6 Queen spectral fovea lock (stdev 9.97&times; Q-lock); Local sympatric wins 19/21 playback reps (1.97&times; p=.0001, 3.00&times; guard); CHC acquired post-entry (d=4.84)</td><td class="pass">PASS</td></tr>
+        <tr><td><strong>WHALE-T1</strong></td><td>Sharma, Gero, Andreas et al. (2024), 3,496 pairs</td><td>Scalar Duration on handoff: -0.0012s (p=.891 NULL)</td><td>Polarity (-0.0194, p=.0088) &amp; End-Stretch (-0.0365, p=.0016) accelerate on turn handoffs (41.5% overlap)</td><td class="pass">PASS</td></tr>
+        <tr><td><strong>WHALE-T2</strong></td><td>Same-click turn handoffs (n=1,397)</td><td>Within-recording shuffled null</td><td>Dyadic polarity mirroring excess r=+0.129 (p=.00033) &gt; scalar rubato +0.089 (p=.00033); nClicks anti-coupled (-0.144, p=.00067)</td><td class="pass">PASS</td></tr>
+        <tr><td><strong>WHALE-T3</strong></td><td>DominicaCodas EC1 (1+1+3 n=3,418, 5R1 n=1,510)</td><td>Within-EC1 social-unit micro-dialect</td><td>Strict whole-day-grouped CV indistinguishable from day-shuffled null (p=.864, p=.631): local chart lives at Clan level</td><td class="null">CLEAN NULL</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    Repository: <a href="https://github.com/Atlas3DSS/bio-diphthong-local-chart">Atlas3DSS/bio-diphthong-local-chart</a> &middot;
+    Offline verifier: <code>python3 -B scripts/verify_bio_diphthongs.py --strict-sums</code> &middot;
+    <code>certifies_zero_unknowns = false</code>
+  </footer>
+</main>
+</body>
+</html>

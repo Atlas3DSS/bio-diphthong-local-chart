@@ -1,0 +1,126 @@
+{
+  "playback_crossover": {
+    "total": {
+      "n_reps": 21,
+      "sympatric_mean": 19.571,
+      "allopatric_mean": 9.952,
+      "queen_mean": 30.905,
+      "white_noise_mean": 4.429,
+      "ratio_sym_over_allo": 1.967,
+      "sym_gt_allo_wins": 19,
+      "sym_lt_allo_losses": 1,
+      "p_perm": 9.999000099990002e-05
+    },
+    "walk": {
+      "n_reps": 21,
+      "sympatric_mean": 11.857,
+      "allopatric_mean": 7.333,
+      "queen_mean": 17.429,
+      "white_noise_mean": 3.952,
+      "ratio_sym_over_allo": 1.617,
+      "sym_gt_allo_wins": 14,
+      "sym_lt_allo_losses": 3,
+      "p_perm": 0.0044995500449955
+    },
+    "anten": {
+      "n_reps": 21,
+      "sympatric_mean": 4.381,
+      "allopatric_mean": 1.81,
+      "queen_mean": 7.143,
+      "white_noise_mean": 0.286,
+      "ratio_sym_over_allo": 2.421,
+      "sym_gt_allo_wins": 17,
+      "sym_lt_allo_losses": 0,
+      "p_perm": 0.00019998000199980003
+    },
+    "guard": {
+      "n_reps": 21,
+      "sympatric_mean": 1.429,
+      "allopatric_mean": 0.476,
+      "queen_mean": 3.857,
+      "white_noise_mean": 0.0,
+      "ratio_sym_over_allo": 3.0,
+      "sym_gt_allo_wins": 13,
+      "sym_lt_allo_losses": 1,
+      "p_perm": 0.0015998400159984002
+    }
+  },
+  "behaviour": {
+    "by_cell": {
+      "ant_PL_larva_PL_S": {
+        "n_trials": 19,
+        "adoption_rate": 1.0,
+        "adoption_n": 19,
+        "median_ado_min_if_adopted": 180.0,
+        "mean_agg_per_5min": 0.382,
+        "mean_pos_per_5min": 2.509,
+        "mean_survival_days": 12.07,
+        "n_surv": 15
+      },
+      "ant_PL_larva_NL_A": {
+        "n_trials": 25,
+        "adoption_rate": 0.88,
+        "adoption_n": 25,
+        "median_ado_min_if_adopted": 120.0,
+        "mean_agg_per_5min": 0.45,
+        "mean_pos_per_5min": 4.07,
+        "mean_survival_days": 11.17,
+        "n_surv": 23
+      },
+      "ant_NL_larva_NL_S": {
+        "n_trials": 21,
+        "adoption_rate": 0.8095,
+        "adoption_n": 21,
+        "median_ado_min_if_adopted": 120.0,
+        "mean_agg_per_5min": 0.488,
+        "mean_pos_per_5min": 1.353,
+        "mean_survival_days": 7.65,
+        "n_surv": 17
+      },
+      "ant_NL_larva_PL_A": {
+        "n_trials": 17,
+        "adoption_rate": 0.9412,
+        "adoption_n": 17,
+        "median_ado_min_if_adopted": 240.0,
+        "mean_agg_per_5min": 2.363,
+        "mean_pos_per_5min": 3.27,
+        "mean_survival_days": 6.5,
+        "n_surv": 14
+      }
+    },
+    "sym_vs_allo": {
+      "adoption_rate": {
+        "n_S": 40,
+        "n_A": 42,
+        "mean_S": 0.9,
+        "mean_A": 0.9048,
+        "diff_S_minus_A": -0.0048,
+        "p_perm": 1.0
+      },
+      "agg_per_5min": {
+        "n_S": 40,
+        "n_A": 42,
+        "mean_S": 0.4375,
+        "mean_A": 1.2242,
+        "diff_S_minus_A": -0.7867,
+        "p_perm": 0.13857228554289142
+      },
+      "pos_per_5min": {
+        "n_S": 40,
+        "n_A": 42,
+        "mean_S": 1.9021,
+        "mean_A": 3.746,
+        "diff_S_minus_A": -1.8439,
+        "p_perm": 0.19696060787842432
+      },
+      "survival_days": {
+        "n_S": 32,
+        "n_A": 37,
+        "mean_S": 9.7188,
+        "mean_A": 9.4054,
+        "diff_S_minus_A": 0.3133,
+        "p_perm": 0.9102179564087183
+      }
+    }
+  }
+}
